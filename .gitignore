@@ -1,0 +1,19 @@
+# STM32CubeIDE generated build products
+Demo_Driver/Debug/
+Demo_Driver/Release/
+
+# Workspace-specific launch configurations can contain local absolute paths
+Demo_Driver/*.launch
+
+# Eclipse workspace metadata
+.metadata/
+
+# Qt/CMake build and local test output
+build/
+host/QtConsole/build/
+host/QtConsole/results.csv
+host/QtConsole/CMakeFiles/
+host/QtConsole/CMakeCache.txt
+host/QtConsole/Makefile
+host/QtConsole/*.user
+
